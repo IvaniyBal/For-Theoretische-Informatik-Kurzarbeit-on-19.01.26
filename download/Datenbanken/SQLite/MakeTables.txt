@@ -1,0 +1,14 @@
+' 	Umwandlung
+' eines Klett-Buch-DB-Makros "*.SQL"
+' in eine SQLite-Datenbank "*.SDB"
+
+' In *.SQL erste Zeilen löschen;
+' 1. Zeile muss lauten: BEGIN TRANSACTION;
+' letzte Zeile muss lauten: COMMIT;
+
+' In SQLite befehlen: File / Import / from SQL
+' und zu Anfang DB-Erzeugung bejahen: Save_As *.SDB
+
+BEGIN TRANSACTION;
+
+COMMIT;
